@@ -1,0 +1,40 @@
+[gd_scene format=3 uid="uid://7vceg4revjff"]
+
+[ext_resource type="Texture2D" uid="uid://crih7sr1ot1ed" path="res://assets/imgs/collectable_star.png" id="1_qmmdv"]
+[ext_resource type="Script" uid="uid://dag7n68hylby1" path="res://scripts/anchor.gd" id="1_vgjgh"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vgjgh"]
+atlas = ExtResource("1_qmmdv")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_uksmj"]
+atlas = ExtResource("1_qmmdv")
+region = Rect2(0, 32, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_wuq5r"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vgjgh")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_uksmj")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_tivsa"]
+size = Vector2(9, 9)
+
+[node name="Area2D" type="Area2D" unique_id=215242979]
+script = ExtResource("1_vgjgh")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1418684823]
+sprite_frames = SubResource("SpriteFrames_wuq5r")
+autoplay = "default"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1330865687]
+position = Vector2(-0.5, -0.5)
+shape = SubResource("RectangleShape2D_tivsa")
