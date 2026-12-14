@@ -1,0 +1,74 @@
+[gd_scene format=3 uid="uid://bn004n3vtjwm3"]
+
+[ext_resource type="Script" uid="uid://cmyykkm0ay4ee" path="res://scripts/fire.gd" id="1_xqmqg"]
+[ext_resource type="Texture2D" uid="uid://cl143jt0wklrf" path="res://assets/imgs/Fiyah.png" id="2_g5mbl"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_tivsa"]
+radius = 30.0
+height = 96.0
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rach5"]
+atlas = ExtResource("2_g5mbl")
+region = Rect2(0, 0, 58, 72)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_txieb"]
+atlas = ExtResource("2_g5mbl")
+region = Rect2(58, 0, 58, 72)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4l61p"]
+atlas = ExtResource("2_g5mbl")
+region = Rect2(116, 0, 58, 72)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_10wrr"]
+atlas = ExtResource("2_g5mbl")
+region = Rect2(0, 72, 58, 72)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_theev"]
+atlas = ExtResource("2_g5mbl")
+region = Rect2(58, 72, 58, 72)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3l77w"]
+atlas = ExtResource("2_g5mbl")
+region = Rect2(116, 72, 58, 72)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_wuq5r"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rach5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_txieb")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4l61p")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_10wrr")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_theev")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3l77w")
+}],
+"loop": 1,
+"name": &"idle",
+"speed": 5.0
+}]
+
+[node name="Fire" type="Area2D" unique_id=1841923091]
+script = ExtResource("1_xqmqg")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=446381156]
+position = Vector2(-1, -11)
+shape = SubResource("CapsuleShape2D_tivsa")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=2030965369]
+position = Vector2(2, -4)
+sprite_frames = SubResource("SpriteFrames_wuq5r")
+animation = &"idle"
+autoplay = "idle"
+frame_progress = 0.5162115
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

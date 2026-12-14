@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://crih7sr1ot1ed"
-path="res://.godot/imported/collectable_star.png-72f007fb9add320f0384508cba6db4ac.ctex"
+uid="uid://dr4fgoocpqpfo"
+path="res://.godot/imported/box_for_changer.png-0932635d2c683ab894ab65fa0dad3146.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/imgs/collectable_star.png"
-dest_files=["res://.godot/imported/collectable_star.png-72f007fb9add320f0384508cba6db4ac.ctex"]
+source_file="res://assets/imgs/box_for_changer.png"
+dest_files=["res://.godot/imported/box_for_changer.png-0932635d2c683ab894ab65fa0dad3146.ctex"]
 
 [params]
 

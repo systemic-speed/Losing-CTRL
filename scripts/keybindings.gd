@@ -5,15 +5,17 @@ var left: Array[Key]
 var right: Array[Key]
 var jump: Array[Key]
 var dash: Array[Key]
+var anchor: Array[Key]
 
-func _init(keys_left: Array[Key], keys_right: Array[Key], keys_jump: Array[Key], keys_dash: Array[Key]) -> void:
+func _init(keys_left: Array[Key], keys_right: Array[Key], keys_jump: Array[Key], keys_dash: Array[Key], key_anchor: Array[Key]) -> void:
 	self.left = keys_left
 	self.right = keys_right
 	self.jump = keys_jump
 	self.dash = keys_dash
+	self.anchor = key_anchor
 
-func new(keys_left: Array[Key], keys_right: Array[Key], keys_jump: Array[Key], keys_dash: Array[Key]):
-	self._init(keys_left, keys_right, keys_jump, keys_dash)
+func new(keys_left: Array[Key], keys_right: Array[Key], keys_jump: Array[Key], keys_dash: Array[Key], key_anchor: Array[Key]):
+	self._init(keys_left, keys_right, keys_jump, keys_dash, key_anchor)
 	
 func apply_binds():
 	var binds := {
@@ -21,6 +23,7 @@ func apply_binds():
 		"right": self.right,
 		"jump": self.jump,
 		"dash": self.dash,
+		"anchor": self.anchor
 	} 
 	
 	for action_name in binds.keys():

@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://2yyqxowqqw1f"
-path="res://.godot/imported/Checkpoint (Flag Idle)(64x64).png-421e7edd34172d2c456782d49d353f01.ctex"
+path="res://.godot/imported/Checkpoint.png-b344611ddcafaa957fb04fe1f30cc6ff.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/just_in_case/images/Tilemap/Checkpoint (Flag Idle)(64x64).png"
-dest_files=["res://.godot/imported/Checkpoint (Flag Idle)(64x64).png-421e7edd34172d2c456782d49d353f01.ctex"]
+source_file="res://assets/imgs/Checkpoint.png"
+dest_files=["res://.godot/imported/Checkpoint.png-b344611ddcafaa957fb04fe1f30cc6ff.ctex"]
 
 [params]
 
